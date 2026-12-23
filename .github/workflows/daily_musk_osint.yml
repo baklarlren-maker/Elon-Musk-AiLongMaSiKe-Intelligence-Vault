@@ -1,0 +1,48 @@
+name: Daily Elon Musk OSINT Intelligence Pipeline
+
+on:
+  schedule:
+    # 每天北京时间 08:30（UTC 00:30）自动运行
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-and-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup uv and Python 3.12
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Musk OSINT ingestion, S/A/C grading & optional Feishu Webhook push
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          X_RSSHUB_URLS: ${{ secrets.X_RSSHUB_URLS }}
+        run: |
+          uv run --python 3.12 --with requests --with feedparser --with youtube-transcript-api python scripts/musk_osint_pipeline.py
+
+      - name: Commit and push daily Obsidian briefing & archives
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "00_总控导航与MOC/" "01_每日高信号情报简报/" "02_全渠道动态归档/" "data/seen_items.json" "data/latest_daily_digest.json"
+          if git diff --cached --quiet; then
+            echo "No new intelligence updates to commit today."
+          else
+            git commit -m "chore(daily): Elon Musk OSINT intelligence $(date -u +'%Y-%m-%d')"
+            git push
+          fi

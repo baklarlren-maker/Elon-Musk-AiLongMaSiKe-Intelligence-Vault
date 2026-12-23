@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 13:53:14",
+  "briefing_local_path": "01_每日高信号情报简报\\2026-12-23_马斯克全渠道高信号情报早报.md",
+  "counts": {
+    "s": 26,
+    "a": 8,
+    "c": 0,
+    "total": 34
+  },
+  "llm_brief": null,
+  "s_items": [
+    {
+      "id": "4eda9b910f6604d1",
+      "title": "[SEC 4] Elon Musk (个人监管申报) 官方监管申报 (2025-12-31)",
+      "date": "2025-12-31",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Elon Musk (个人监管申报))",
+      "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465925125703/xslF345X05/tm2534544-1_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Elon Musk (个人监管申报) (CIK 0001494730) 于 2025-12-31 递交 4 文件（编号 0001104659-25-125703，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "85103c2461ce6066",
+      "title": "[SEC 4] Elon Musk (个人监管申报) 官方监管申报 (2026-04-23)",
+      "date": "2026-04-23",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Elon Musk (个人监管申报))",
+      "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926047678/xslF345X06/tm2612285-1_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Elon Musk (个人监管申报) (CIK 0001494730) 于 2026-04-23 递交 4 文件（编号 0001104659-26-047678，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "92fad41611bc59f9",
+      "title": "[SEC 4] Elon Musk (个人监管申报) 官方监管申报 (2026-06-17)",
+      "date": "2026-06-17",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Elon Musk (个人监管申报))",
+      "url": "https://www.sec.gov/Archives/edgar/data/1494730/000162828026044069/xslF345X06/wk-form4_1781740812.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Elon Musk (个人监管申报) (CIK 0001494730) 于 2026-06-17 递交 4 文件（编号 0001628280-26-044069，说明：FORM 4）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "fb44147abc74c81e",
+      "title": "[SEC 4] Elon Musk (个人监管申报) 官方监管申报 (2026-06-17)",
+      "date": "2026-06-17",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Elon Musk (个人监管申报))",
+      "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926075213/xslF345X06/tm2618092-2_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Elon Musk (个人监管申报) (CIK 0001494730) 于 2026-06-17 递交 4 文件（编号 0001104659-26-075213，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "bebe461c0b72cccf",
+      "title": "[SEC 8-K] Tesla Inc. 官方监管申报 (2026-12-07)",
+      "date": "2026-12-07",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Tesla Inc.)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "summary": "美国证监会 EDGAR 实测直取：Tesla Inc. (CIK 0001318605) 于 2026-12-07 递交 8-K 文件（编号 0001628280-26-077532，说明：8-K）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "b543545e3ac0b369",
+      "title": "[SEC 4] Tesla Inc. 官方监管申报 (2026-12-08)",
+      "date": "2026-12-08",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Tesla Inc.)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/xslF345X06/tm2631517-1_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Tesla Inc. (CIK 0001318605) 于 2026-12-08 递交 4 文件（编号 0001104659-26-135696，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "34425cbf1f7f2406",
+      "title": "[SEC 4] Tesla Inc. 官方监管申报 (2026-12-15)",
+      "date": "2026-12-15",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Tesla Inc.)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137459/xslF345X06/tm2631875-1_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Tesla Inc. (CIK 0001318605) 于 2026-12-15 递交 4 文件（编号 0001104659-26-137459，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "5ac9bc0ae93484e6",
+      "title": "[SEC 4] Tesla Inc. 官方监管申报 (2026-12-16)",
+      "date": "2026-12-16",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Tesla Inc.)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Tesla Inc. (CIK 0001318605) 于 2026-12-16 递交 4 文件（编号 0001104659-26-137966，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "9d8b1d4090dedb4a",
+      "title": "[SEC 4] Tesla Inc. 官方监管申报 (2026-12-18)",
+      "date": "2026-12-18",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Tesla Inc.)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Tesla Inc. (CIK 0001318605) 于 2026-12-18 递交 4 文件（编号 0001104659-26-139278，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "7a9255df6f3391e4",
+      "title": "[SEC 4] Elon Musk (个人监管申报) 官方监管申报 (2026-12-21)",
+      "date": "2026-12-21",
+      "sector": "SEC监管",
+      "source": "SEC EDGAR (Elon Musk (个人监管申报))",
+      "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
+      "summary": "美国证监会 EDGAR 实测直取：Elon Musk (个人监管申报) (CIK 0001494730) 于 2026-12-21 递交 4 文件（编号 0001104659-26-139807，说明：OWNERSHIP DOCUMENT）。硬核法律效力一手监管源，请对照核验财务/股权/高管激励变动。",
+      "force_grade": "S级-战略必读",
+      "bucket": "sec",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "f6c804d30f5a64e8",
+      "title": "[SpaceX 近期已飞] Starship | Starlink Group 31-3 (Starship Flight 16) (Launch Successful)",
+      "date": "2026-12-21",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+      "summary": "发射窗口(UTC)：2026-12-21 21:13 | 状态：Launch Successful | 发射台：Orbital Launch Pad 2。任务概述：16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site",
+      "force_grade": "S级-战略必读",
+      "bucket": "spacex",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "4afac16587aca775",
+      "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
+      "date": "2026-12-21",
+      "sector": "Tesla",
+      "source": "Electrek (Tesla / 储能 / 智驾快讯)",
+      "url": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
+      "summary": "Matt Holm, the Austin real-estate agent in line to be the first private owner of a Tesla Cybercab, wants the $29,990 two-seater to pick up prospective clients and bring them to his office. Tesla’s contract says the car is for “personal, non-commercial use only.” Holm isn’t a random customer, either. He runs the Tesla owners’ club in Austin and has owned nine Teslas. And even he was torn about buying one, telling The ",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "aee7ca45fb429159",
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight - CNBC",
+      "date": "2026-12-22",
+      "sector": "SpaceX",
+      "source": "Google News - Elon Musk & 六大公司重磅",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmEzM24tcGJMUXd6VXc1cFlnRV85LWxqWTREZTdyZmNrM3ZWZGxXOTZ1SWtNYnZwRS05TU9adzUxdzBzX2pfSUhVdWN1SEc3MGY0Z0JYMmtNd3lhTW15WXgyMlRDX3ZKSTFkQk16eXFiTUpnc3R1d1ozNW1DU3EtREVQREpzV3N6MnptZEwyS3Aybkc1OEQ2aDlHNUFjOHNQVExWWE14d0ROZ9IBrwFBVV95cUxOSlJSU3lPekJTbk9vazg2YmMxbExrNHdNcmg3RlNEbVR2UmlIbUdfNjlqTTF2d3oxQkthWHFETWVLMWRHOG9GQW5zWWFPOWRpSmFfS2F2THBVWjhsa2RNUmc1QzkxYnJpME9mc3BPaml2NUEtRXNKUEJfTkRTdW1hM2Q5VFozOFFoNVdORFI2eEhiMFZjRFduNEdTMEl5ZFpCbDVWWnZseEJrb3Fua2Fn?oc=5",
+      "summary": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight &nbsp;&nbsp; CNBC",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "167e45e4668d2544",
+      "title": "SpaceX catches an entire Starship for the first time - Scientific American",
+      "date": "2026-12-22",
+      "sector": "SpaceX",
+      "source": "Google News - Elon Musk & 六大公司重磅",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHpON0cwcDdfQ0tTdlU3aDVlOWIxeEU1NnpxVG9GTFNMdnA5Qi1kTlVrdjZuMTZXZ1czV0MycEdsUXlaYjZ5ZVptUWNoUDVCWGc1NDEyTUxweUdWcjZMN3c4ZTNrdUgwaVJCYmo1YnB1X01LYkZreHZZYjRqY1ZWNlZBVlh0MkV3YkdCajFKbEhVYjZuY2sxWlFyVC1HTE84Tk9wX3pic3F3cUlFWHlwcTBTRE9icUpMRGVaamo3SjJaUUc5?oc=5",
+      "summary": "SpaceX catches an entire Starship for the first time &nbsp;&nbsp; Scientific American",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "fade4d0a419df143",
+      "title": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster - The New York Times",
+      "date": "2026-12-22",
+      "sector": "SpaceX",
+      "source": "Google News - Elon Musk & 六大公司重磅",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTNJaWJ5cTAzbkU3VDdMZkxDRUdBUWpzX3VDQm1hQldINndCc3V0RUFZNDN5QkJ6Vlg4UmNPZ0hBTW9HZ21FQ0ZaYXYwWHVtVmp6V2piNExOOV93aVptOGZsMUNGWm1qQ0ZaQ1QzOUZzcDMzZGpUTUE4ZlA2S1hGZ0tR?oc=5",
+      "summary": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster &nbsp;&nbsp; The New York Times",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "0235fb6c9a4d0741",
+      "title": "星舰全箭回收创造历史！商业航天迎复用时代 多股业绩倍增可期(名单) - 东方财富",
+      "date": "2026-12-22",
+      "sector": "SpaceX",
+      "source": "Google News 中文 - 埃隆马斯克动态",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16eEtSakZ0SmlMN2N5NlFTUEhSMUJZMFIwcVZVM3pPU3RVcDNRSEJJektSVkNIVHppcmpaNFpEcU5nb2pCMlVybF9DQWFud3B5bjZYX3NUOExvUTBRQnBhaQ?oc=5",
+      "summary": "星舰全箭回收创造历史！商业航天迎复用时代 多股业绩倍增可期(名单) &nbsp;&nbsp; 东方财富",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "341dd08f2089dc8f",
+      "title": "[SpaceX 即将发射] Falcon 9 Block 5 | Starlink Group 15-21 (Go for Launch)",
+      "date": "2026-12-23",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+      "summary": "发射窗口(UTC)：2026-12-23 20:02 | 状态：Go for Launch | 发射台：Space Launch Complex 4E。任务概述：A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "force_grade": "S级-战略必读",
+      "bucket": "spacex",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "fb2cc81091dade81",
+      "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket - Reuters",
+      "date": "2026-12-23",
+      "sector": "SpaceX",
+      "source": "Google News - Elon Musk & 六大公司重磅",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5",
+      "summary": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket &nbsp;&nbsp; Reuters",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "bddda94aff097208",
+      "title": "美“星舰”首次在同一次任务中实现“双回收” - 新华网",
+      "date": "2026-12-23",
+      "sector": "SpaceX",
+      "source": "Google News 中文 - 埃隆马斯克动态",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZNGxHRmxPMmE1NUxRQTlVcDF5RktjRWVaNC0yenJGTXBsZDZnb19tVnR1MlJkSll3MVZYYV9zZmRjdFJVbEwzY3R0dDZyNEtpSVhkMUwzV1pKMXAzVjh4bkczZHNTZGFaTHlvakkxSzNud3Y3OG0taFNKMG1xX1k?oc=5",
+      "summary": "美“星舰”首次在同一次任务中实现“双回收” &nbsp;&nbsp; 新华网",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "42c70d5e94a1e1c0",
+      "title": "史上首次！美“星舰”实现“双回收”，这次没炸 - 观察者网",
+      "date": "2026-12-23",
+      "sector": "SpaceX",
+      "source": "Google News 中文 - 埃隆马斯克动态",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ta3lucHl4dFZzMDdxZlNjSGNuQm9pZVNMbGpNdkxZakhlaG81OTFnOUZ1WlFpdVFvMklnbXRNeXBUYmlzQkU5TkpzZi1CemF3NFFSemdYSWV1eHphTHNLcnpPb3hlc3RQQ29panBSejI?oc=5",
+      "summary": "史上首次！美“星舰”实现“双回收”，这次没炸 &nbsp;&nbsp; 观察者网",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "e6ba534e4931622c",
+      "title": "史上首次！SpaceX星舰两级完整回收，马斯克：状态良好，将重复使用 - ThePaper.cn",
+      "date": "2026-12-23",
+      "sector": "SpaceX",
+      "source": "Google News 中文 - 埃隆马斯克动态",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TR3NvcG40S1AtVy1RVDVfU0dJZUpfaTFadGZyVXNQT2toeGpJSHFYOU12UGQ3V24wWUgyX2dPMklIT3VnUE4yTDBDT1lsVGJGb0UzeVpzY0ExSFpuZEZBMQ?oc=5",
+      "summary": "史上首次！SpaceX星舰两级完整回收，马斯克：状态良好，将重复使用 &nbsp;&nbsp; ThePaper.cn",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "17177b64e1336b1c",
+      "title": "SpaceX星舰实现“助推器+飞船”双回收，马斯克称“可重复使用是实现多行星生存的根本” - 中新经纬",
+      "date": "2026-12-23",
+      "sector": "SpaceX",
+      "source": "Google News 中文 - 埃隆马斯克动态",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBidUFWa1VMNFVSV3VUcVhiMWlrcFlCVnFSanEwUFUydWtyWmJacm1fMGNpZ1JtOGx5UldwMG44S1ZrbXl1aDdkVmc1WTRzcGlVZFNrZkQtWGJrTHJHRU9vTkpoYVdNX3c?oc=5",
+      "summary": "SpaceX星舰实现“助推器+飞船”双回收，马斯克称“可重复使用是实现多行星生存的根本” &nbsp;&nbsp; 中新经纬",
+      "bucket": "news",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "86f91ab939b79005",
+      "title": "[SpaceX 即将发射] Falcon 9 Block 5 | USSF-494 (Go for Launch)",
+      "date": "2026-12-28",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
+      "summary": "发射窗口(UTC)：2026-12-28 01:48 | 状态：Go for Launch | 发射台：Space Launch Complex 4E。任务概述：A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communi",
+      "force_grade": "S级-战略必读",
+      "bucket": "spacex",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "d6b35b48897e8d89",
+      "title": "[SpaceX 即将发射] Falcon 9 Block 5 | Starlink Group 15-19 (Go for Launch)",
+      "date": "2026-12-30",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "summary": "发射窗口(UTC)：2026-12-30 18:21 | 状态：Go for Launch | 发射台：Space Launch Complex 4E。任务概述：A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "force_grade": "S级-战略必读",
+      "bucket": "spacex",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "68bb26b614accf00",
+      "title": "[SpaceX 即将发射] Falcon 9 Block 5 | NROL-195 (To Be Confirmed)",
+      "date": "2027-01-03",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+      "summary": "发射窗口(UTC)：2027-01-03 08:50 | 状态：To Be Confirmed | 发射台：Space Launch Complex 4E。任务概述：Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "force_grade": "S级-战略必读",
+      "bucket": "spacex",
+      "grade": "S级-战略必读"
+    },
+    {
+      "id": "4a5031940f847852",
+      "title": "[SpaceX 即将发射] Falcon 9 Block 5 | Amazon Leo (LF-05) (To Be Determined)",
+      "date": "2027-01-31",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+      "summary": "发射窗口(UTC)：2027-01-31 00:00 | 状态：To Be Determined | 发射台：Space Launch Complex 40。任务概述：Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 sate",
+      "force_grade": "S级-战略必读",
+      "bucket": "spacex",
+      "grade": "S级-战略必读"
+    }
+  ],
+  "a_items": [
+    {
+      "id": "325a7312887e1b93",
+      "title": "[SpaceX 近期已飞] Falcon 9 Block 5 | NROL-53 (Launch Successful)",
+      "date": "2026-12-11",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+      "summary": "发射窗口(UTC)：2026-12-11 14:00 | 状态：Launch Successful | 发射台：Space Launch Complex 4E。任务概述：Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+      "force_grade": "A级-高价值动态",
+      "bucket": "spacex",
+      "grade": "A级-高价值动态"
+    },
+    {
+      "id": "27ada9392c2fb682",
+      "title": "[SpaceX 近期已飞] Falcon 9 Block 5 | USSF-321 (Launch Successful)",
+      "date": "2026-12-14",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "summary": "发射窗口(UTC)：2026-12-14 02:10 | 状态：Launch Successful | 发射台：Space Launch Complex 4E。任务概述：A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force thr",
+      "force_grade": "A级-高价值动态",
+      "bucket": "spacex",
+      "grade": "A级-高价值动态"
+    },
+    {
+      "id": "c456b103968a6161",
+      "title": "[SpaceX 近期已飞] Falcon 9 Block 5 | USSF-491 (Launch Successful)",
+      "date": "2026-12-17",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
+      "summary": "发射窗口(UTC)：2026-12-17 06:19 | 状态：Launch Successful | 发射台：Space Launch Complex 4E。任务概述：A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communi",
+      "force_grade": "A级-高价值动态",
+      "bucket": "spacex",
+      "grade": "A级-高价值动态"
+    },
+    {
+      "id": "2e68117944135cbf",
+      "title": "[SpaceX 近期已飞] Falcon 9 Block 5 | Amazon Leo (LF-04) (Launch Successful)",
+      "date": "2026-12-19",
+      "sector": "SpaceX",
+      "source": "Launch Library 2 (SpaceX 官方任务追踪)",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
+      "summary": "发射窗口(UTC)：2026-12-19 11:18 | 状态：Launch Successful | 发射台：Space Launch Complex 40。任务概述：Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 sate",
+      "force_grade": "A级-高价值动态",
+      "bucket": "spacex",
+      "grade": "A级-高价值动态"
+    },
+    {
+      "id": "bc6d5fbc99d3d266",
+      "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+      "date": "2026-12-21",
+      "sector": "Tesla",
+      "source": "Electrek (Tesla / 储能 / 智驾快讯)",
+      "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+      "summary": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 2019. Federal investigators warned about it after the first one. more…",
+      "bucket": "news",
+      "grade": "A级-高价值动态"
+    },
+    {
+      "id": "7847e8ef05842330",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas - Ars Technica",
+      "date": "2026-12-22",
+      "sector": "SpaceX",
+      "source": "Google News - Elon Musk & 六大公司重磅",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWRSSTdNZ3dHN0JiZmI0YTMwMl92VXY4dGhNY3ZXNXJQbFl0clVmYms4T3NSWWYzMUR4THRkNkJzamxwRXlEMm1LU3FzMk9VR0NzRy1MQ0FzOWhMX0hLVzFnLWlzWElPdnlDZUMzeGZ0TWFzbUtXZE1hODdyWHpra1VPNzhwYWRUVUlwQy1OVVpnZG9KSk50ZXBJVG1yR0ZzNkNXR0JqNllSRW5qazNSWGdNRkJadw?oc=5",
+      "summary": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas &nbsp;&nbsp; Ars Technica",
+      "bucket": "news",
+      "grade": "A级-高价值动态"
+    },
+    {
+      "id": "2297dae448a2e139",
+      "title": "SpaceX completes historic 'double catch' - ABC News - Breaking News, Latest News and Videos",
+      "date": "2026-12-22",
+      "sector": "SpaceX",
+      "source": "Google News - Elon Musk & 六大公司重磅",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5",
+      "summary": "SpaceX completes historic 'double catch' &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "bucket": "news",
+      "grade": "A级-高价值动态"
+    },
+    {
+      "id": "1c376786c288012b",
+      "title": "马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢 - 财联社",
+      "date": "2026-12-23",
+      "sector": "SpaceX",
+      "source": "Google News 中文 - 埃隆马斯克动态",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45V3luUFROc1NSWDhxTVNjTVFKRnpuN0twX3d5bnF5TzlKSmdaWWw2QWxELVg3eFBWclJtWHhqNm1rZHctY1FaRw?oc=5",
+      "summary": "马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢 &nbsp;&nbsp; 财联社",
+      "bucket": "news",
+      "grade": "A级-高价值动态"
+    }
+  ],
+  "c_items": [],
+  "health": [
+    {
+      "source": "SEC EDGAR Tesla Inc.",
+      "status": "OK",
+      "count": 5
+    },
+    {
+      "source": "SEC EDGAR Elon Musk (个人监管申报)",
+      "status": "OK",
+      "count": 5
+    },
+    {
+      "source": "Launch Library 2 (即将发射)",
+      "status": "OK",
+      "count": 5
+    },
+    {
+      "source": "Launch Library 2 (近期已飞)",
+      "status": "OK",
+      "count": 5
+    },
+    {
+      "source": "Google News - Elon Musk & 六大公司重磅",
+      "status": "OK",
+      "count": 6
+    },
+    {
+      "source": "Google News 中文 - 埃隆马斯克动态",
+      "status": "OK",
+      "count": 6
+    },
+    {
+      "source": "NASASpaceflight (NSF 航天工程深度)",
+      "status": "ERROR: 403 Client Error: Forbidden for url: https://www.nasaspaceflight.com/feed/",
+      "count": 0
+    },
+    {
+      "source": "Electrek (Tesla / 储能 / 智驾快讯)",
+      "status": "OK",
+      "count": 2
+    },
+    {
+      "source": "Ars Technica Science (Eric Berger 航天专栏)",
+      "status": "OK",
+      "count": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Secrets & local tokens (NEVER commit)
+.env
+*.env.local
+*.key
+*.pem
+*_qr.png
+
+# Temporary runtime files & large raw caches
+data/_tmp_*
+data/github_api_raw_cache.json
+data/media_cache/
+
+# Obsidian personal UI state (prevents cross-device merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
