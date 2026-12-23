@@ -1,48 +1,49 @@
-name: Daily Elon Musk OSINT Intelligence Pipeline
+name: Daily Elon Musk OSINT V2 Sync & Lint
 
 on:
   schedule:
-    # 每天北京时间 08:30（UTC 00:30）自动运行
-    - cron: "30 0 * * *"
+    - cron: "30 0 * * *"   # 每日 08:30 北京时间 (UTC 00:30)
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  collect-and-archive:
+  collect-lint-sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Setup uv and Python 3.12
+      - name: Setup uv
         uses: astral-sh/setup-uv@v5
-        with:
-          python-version: "3.12"
 
-      - name: Run Musk OSINT ingestion, S/A/C grading & optional Feishu Webhook push
+      - name: Run V2 OSINT curated pipeline (SEC XML decode + LL2 human URLs + clustering)
         env:
-          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
-          LLM_MODEL: ${{ secrets.LLM_MODEL }}
-          X_RSSHUB_URLS: ${{ secrets.X_RSSHUB_URLS }}
         run: |
-          uv run --python 3.12 --with requests --with feedparser --with youtube-transcript-api python scripts/musk_osint_pipeline.py
+          uv run --python 3.12 --with requests --with feedparser python scripts/musk_osint_pipeline.py --mode daily
 
-      - name: Commit and push daily Obsidian briefing & archives
+      - name: Run strict vault lint gate (0 ERROR required)
+        run: |
+          uv run --python 3.12 python scripts/lint_vault.py --strict
+
+      - name: Push curated executive digest to Feishu Group Webhook (if configured)
+        if: ${{ secrets.FEISHU_WEBHOOK_URL != '' }}
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+        run: |
+          uv run --python 3.12 --with requests python scripts/feishu_sync_and_push.py --webhook-only
+
+      - name: Commit and push updated vault & README index
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "00_总控导航与MOC/" "01_每日高信号情报简报/" "02_全渠道动态归档/" "data/seen_items.json" "data/latest_daily_digest.json"
-          if git diff --cached --quiet; then
-            echo "No new intelligence updates to commit today."
-          else
-            git commit -m "chore(daily): Elon Musk OSINT intelligence $(date -u +'%Y-%m-%d')"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(osint): V2 curated digest & README index sync $(date -u +'%Y-%m-%d')"
             git push
+          else
+            echo "No new curated high-signal events today (silent mode)."
           fi

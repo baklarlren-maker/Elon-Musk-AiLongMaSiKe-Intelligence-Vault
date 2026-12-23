@@ -1,10 +1,14 @@
 ---
-title: "埃隆·马斯克 (Elon Musk) 全生命周期情报总控台 (MOC)"
-updated: "2026-12-23 13:53:14"
+title: "00_埃隆马斯克情报总控台_MOC"
+date: "2026-12-23"
+category: "总控MOC"
+stars: "⭐⭐⭐⭐⭐"
+status: "verified"
+source_raw: "raw/feishu_legacy/埃隆·马斯克了解思路.md"
 tags:
+  - moc
+  - index
   - elon-musk
-  - MOC
-  - dashboard
 ---
 
 # 🚀 埃隆·马斯克 (Elon Musk) 全生命周期情报总控台
