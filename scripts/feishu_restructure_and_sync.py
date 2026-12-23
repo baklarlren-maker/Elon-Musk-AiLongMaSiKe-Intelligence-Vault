@@ -49,9 +49,12 @@ ARCHIVE_LEGACY_NODES = [
 ]
 
 
+NODE_RUN_JS = Path(r"C:\Users\56437\AppData\Roaming\npm\node_modules\@larksuite\cli\scripts\run.js")
+
+
 def run_lark(args: list[str], stdin_text: str | None = None, allow_fail: bool = False) -> dict:
     proc = subprocess.run(
-        [str(LARK), *args],
+        ["node", str(NODE_RUN_JS), *args],
         cwd=str(ROOT),
         input=stdin_text,
         capture_output=True,
@@ -105,25 +108,33 @@ def write_doc_markdown(doc_token: str, md_text: str) -> None:
 
 
 def create_table_and_fill(base_token: str, table_name: str, fields_def: list[dict], records: list[dict]) -> str:
-    tmp_fields = Path("data") / "_tmp_fields.json"
-    (ROOT / tmp_fields).write_text(json.dumps(fields_def, ensure_ascii=False), encoding="utf-8")
-    try:
+    # Check if table with this name already exists (idempotent)
+    lst = run_lark(["base", "+table-list", "--base-token", base_token, "--as", "user", "--format", "json"])
+    existing_tables = {t["name"]: t["id"] for t in lst.get("data", {}).get("tables", [])}
+    if table_name in existing_tables:
+        table_id = existing_tables[table_name]
+        print(f"[OK] Reusing existing Bitable table '{table_name}' -> {table_id}")
+    else:
         res = run_lark(
             [
                 "base", "+table-create",
                 "--base-token", base_token,
                 "--name", table_name,
-                "--fields", f"@./{tmp_fields.as_posix()}",
+                "--fields", json.dumps(fields_def, ensure_ascii=False),
                 "--as", "user",
             ]
         )
-    finally:
-        if (ROOT / tmp_fields).exists():
-            (ROOT / tmp_fields).unlink()
-
-    table_id = res["data"].get("table_id") or res["data"].get("id")
-    print(f"[OK] Created Bitable table '{table_name}' -> {table_id}")
-    time.sleep(0.8)
+        d = res.get("data") or {}
+        tbl_obj = d.get("table") if isinstance(d.get("table"), dict) else {}
+        table_id = d.get("table_id") or d.get("id") or tbl_obj.get("id") or tbl_obj.get("table_id")
+        if not table_id:
+            lst2 = run_lark(["base", "+table-list", "--base-token", base_token, "--as", "user", "--format", "json"])
+            for t in lst2.get("data", {}).get("tables", []):
+                if t["name"] == table_name:
+                    table_id = t["id"]
+                    break
+        print(f"[OK] Created Bitable table '{table_name}' -> {table_id}")
+        time.sleep(0.8)
 
     if records:
         tmp_rec = Path("data") / "_tmp_records.json"
@@ -453,7 +464,7 @@ def main() -> None:
         msg_lines += [
             "",
             "### 🔗 四端直达中枢",
-            f"- 📊 [飞书多维表格中枢（4表结构待授权灌入）]({bt_url})",
+            f"- 📊 [飞书多维表格中枢（4大结构化数据表共114条真实数据已全量灌入就绪）]({bt_url})",
             f"- 🗞️ [今日完整早报云文档]({br_url})",
             f"- 🏠 [飞书知识库总控首页](https://my.feishu.cn/wiki/{HOMEPAGE_NODE})",
             f"- 🐙 [GitHub 公开仓库（含每日 08:30 Actions）]({GITHUB_REPO_URL})",

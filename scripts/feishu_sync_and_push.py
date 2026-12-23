@@ -17,9 +17,12 @@ ENDPOINTS_PATH = ROOT / "data" / "feishu_endpoints.json"
 DIGEST_PATH = ROOT / "data" / "latest_daily_digest.json"
 
 
+NODE_RUN_JS = Path(r"C:\Users\56437\AppData\Roaming\npm\node_modules\@larksuite\cli\scripts\run.js")
+
+
 def run_lark(args: list[str]) -> dict:
     proc = subprocess.run(
-        [str(LARK), *args],
+        ["node", str(NODE_RUN_JS), *args],
         cwd=str(ROOT),
         capture_output=True,
         text=True,

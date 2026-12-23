@@ -6,10 +6,15 @@
   "archive_parent_token": "GI3pwSQKPi0nSjkqPZPcKNSgnKg",
   "space_id": "7592801094389173193",
   "homepage_node": "OjjqwltLMijbo6kDaekclXolnwh",
-  "table_ids": {},
+  "table_ids": {
+    "daily_intel": "tbln5Tex5hhJc8tT",
+    "claim_tracker": "tblTT7rU2UQlitfD",
+    "source_map": "tbll3sxpS0M1qg2i",
+    "quotes_bank": "tblLv9v6DaN1Yb41"
+  },
   "brief_doc_2026-12-23": "GacjwaGlXiJUyjkwakIcUfYgnHy",
   "timeline_eco_doc": "LxaIwFK6VifZfnk3SaHcg7ISnNe",
   "legacy_moved": true,
   "chat_id": "oc_57801b8ae8c4def0a6b3a0d4a77c1425",
-  "last_message_id": "om_x100b7d82613a20b0b2d5f3b7b2a1370"
+  "last_message_id": "om_x100b7d820447a8a0b32fd68515004e0"
 }
