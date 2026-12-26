@@ -13,8 +13,8 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(r"D:\Antigravity的项目工作存放文件夹\埃隆·马斯克 (Elon Musk)")
-LARK_CLI = Path(r"C:\Users\56437\AppData\Roaming\npm\lark-cli.cmd")
+ROOT = Path(__file__).resolve().parent.parent
+LARK_CLI = Path.home() / "AppData" / "Roaming" / "npm" / "lark-cli.cmd"
 
 DIRS = [
     ".obsidian",

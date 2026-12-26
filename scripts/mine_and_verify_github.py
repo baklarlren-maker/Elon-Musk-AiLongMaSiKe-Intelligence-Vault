@@ -19,8 +19,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(r"D:\Antigravity的项目工作存放文件夹\埃隆·马斯克 (Elon Musk)")
-GH_CMD = Path(r"C:\Users\56437\.gemini\config\plugins\github\skills\github\scripts\gh.cmd")
+ROOT = Path(__file__).resolve().parent.parent
+import shutil as _shutil
+GH_CMD = Path(_shutil.which("gh") or (Path.home() / ".gemini" / "config" / "plugins" / "github" / "skills" / "github" / "scripts" / "gh.cmd"))
 CACHE_PATH = ROOT / "data" / "github_api_raw_cache.json"
 OUT_PATH = ROOT / "data" / "github_verified_repos.json"
 

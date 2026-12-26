@@ -14,7 +14,7 @@ from pathlib import Path
 
 from openpyxl import load_workbook
 
-ROOT = Path(r"D:\Antigravity的项目工作存放文件夹\埃隆·马斯克 (Elon Musk)")
+ROOT = Path(__file__).resolve().parent.parent
 EXCEL_PATH = ROOT / "GitHub_埃隆马斯克全渠道追踪与四端同步_全周期宝库全景图.xlsx"
 VERIFIED_JSON = ROOT / "data" / "github_verified_repos.json"
 

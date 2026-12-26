@@ -22,7 +22,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TRANSCRIPT_DIR = ROOT / "03_长访谈与播客逐字稿"
+TRANSCRIPT_DIR = ROOT / "raw" / "transcripts"
 MEDIA_CACHE_DIR = ROOT / "data" / "media_cache"
 
 

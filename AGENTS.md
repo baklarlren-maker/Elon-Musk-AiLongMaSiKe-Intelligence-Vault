@@ -2,7 +2,9 @@
 
 > **工作组板块**：埃隆·马斯克 (Elon Musk) 全生命周期情报追踪与四端同步样板间  
 > **仓库属性**：**公开专题库（PUBLIC）** — `https://github.com/baklarlren-maker/Elon-Musk-AiLongMaSiKe-Intelligence-Vault`  
-> **本地 SSOT 路径**：`D:\Antigravity的项目工作存放文件夹\埃隆·马斯克 (Elon Musk)`（Obsidian 直接打开本目录，不另存副本）
+> **本地 SSOT 路径**：当前仓库根目录（已全量消除本机路径硬编码，Obsidian 直接打开本目录，不另存副本）  
+> **项目专属技能（Antigravity 自动发现）**：[`.agents/skills/elon-musk-osint-vault/SKILL.md`](.agents/skills/elon-musk-osint-vault/SKILL.md)  
+> **新机/双机落地手册**：[`新机迁移与双机落地指南.md`](新机迁移与双机落地指南.md)
 
 ---
 

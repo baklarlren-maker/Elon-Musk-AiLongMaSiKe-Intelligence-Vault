@@ -137,10 +137,12 @@ flowchart TD
 ```text
 Elon-Musk-AiLongMaSiKe-Intelligence-Vault/
 ├── README.md                                          # 首页驾驶舱（本文件，自动回写最近 10 期索引）
-├── AGENTS.md                                          # 工作组治理内核与门禁红线
+├── AGENTS.md                                          # 工作组治理内核与门禁红线（Antigravity 常驻规则）
+├── 新机迁移与双机落地指南.md                            # 换电脑/台式机接管、一键体检与双机分工速查手册
+├── .agents/skills/elon-musk-osint-vault/              # 【项目专属自动发现技能 SKILL.md + 3 份参考手册】
 ├── log.md                                             # 操作与版本演进时间线（倒序）
 ├── GitHub_埃隆马斯克全渠道追踪与四端同步_全周期宝库全景图.xlsx  # 177 库 API 核验宝典
-├── run_daily_sync.bat                                 # Windows 一键采集 → 门禁 → 飞书同步 → Git 推送
+├── run_daily_sync.bat                                 # Windows 跨机自适应一键同步入口（%~dp0 零硬编码）
 ├── raw/                                               # 【底层只读证据库 Append-Only，绝不直推】
 │   ├── assets/                                        # 顶底 SVG 分隔条 + 深浅双模式高清横幅海报
 │   ├── sec_edgar/YYYY-MM/                             # SEC EDGAR 原始 XML / 8-K HTML 证据
@@ -167,11 +169,14 @@ Elon-Musk-AiLongMaSiKe-Intelligence-Vault/
 
 ## 🛡️ 七、内容治理红线、自动化门禁与复用命令
 
-- **核心规范**：[`AGENTS.md`](AGENTS.md) ｜ [`wiki/sop/内容记录与呈现SOP.md`](wiki/sop/内容记录与呈现SOP.md) ｜ [`log.md`](log.md)
+- **核心规范与跨机技能**：[`AGENTS.md`](AGENTS.md) ｜ [项目专属 `SKILL.md`](.agents/skills/elon-musk-osint-vault/SKILL.md) ｜ [`新机迁移与双机落地指南.md`](新机迁移与双机落地指南.md) ｜ [`wiki/sop/内容记录与呈现SOP.md`](wiki/sop/内容记录与呈现SOP.md) ｜ [`log.md`](log.md)
 - **样板间模板**：[`daily-briefing-template.md`](templates/daily-briefing-template.md) ｜ [`weekly-issue-template.md`](templates/weekly-issue-template.md) ｜ [`wiki-distillation-template.md`](templates/wiki-distillation-template.md)
 - **飞书直达**：[飞书知识库首页](https://my.feishu.cn/wiki/OjjqwltLMijbo6kDaekclXolnwh) ｜ [四表情报中枢多维表格](https://my.feishu.cn/wiki/IqjuwgcsoihA6CkPYmOcIWn2ntm)
 
 ```powershell
+# 0. 新电脑 / 台式机首次接管一键体检（自动探测 NVIDIA 独显并可绑定 Obsidian）
+uv run --python 3.12 python scripts/check_machine_env.py --register-obsidian
+
 # 1. 执行 V2 编纂引擎（SEC XML 解析 + SpaceX 人类链接 + 多源聚类 + 自动更新 README 索引）
 uv run --python 3.12 --with requests --with feedparser python scripts/musk_osint_pipeline.py --mode daily
 

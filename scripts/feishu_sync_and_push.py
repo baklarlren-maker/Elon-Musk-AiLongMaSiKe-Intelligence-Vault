@@ -17,7 +17,20 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-NODE_RUN_JS = Path(r"C:\Users\56437\AppData\Roaming\npm\node_modules\@larksuite\cli\scripts\run.js")
+def _resolve_lark_run_js() -> Path:
+    import os
+    env_p = os.environ.get("LARK_CLI_RUN_JS")
+    if env_p and Path(env_p).exists():
+        return Path(env_p)
+    for cand in [
+        Path(os.environ.get("APPDATA", "")) / "npm" / "node_modules" / "@larksuite" / "cli" / "scripts" / "run.js",
+        Path.home() / "AppData" / "Roaming" / "npm" / "node_modules" / "@larksuite" / "cli" / "scripts" / "run.js",
+    ]:
+        if cand.exists():
+            return cand
+    return Path.home() / "AppData" / "Roaming" / "npm" / "node_modules" / "@larksuite" / "cli" / "scripts" / "run.js"
+
+NODE_RUN_JS = _resolve_lark_run_js()
 ENDPOINTS_PATH = ROOT / "data" / "feishu_endpoints.json"
 DIGEST_PATH = ROOT / "data" / "latest_daily_digest.json"
 
